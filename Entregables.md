@@ -1,3 +1,3 @@
-Código resultado:
-Video de explicación:
-Documento:
+- Código resultado:
+- Video de explicación:
+- Documento:
